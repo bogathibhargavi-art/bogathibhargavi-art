@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm [Your Name] 👋
 
-<!--
-**bogathibhargavi-art/bogathibhargavi-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Full Stack Developer Fresher — Java • Spring Boot • MySQL • HTML • CSS • JavaScript
 
-Here are some ideas to get you started:
+- 🔭 Currently building: Student Management System (Spring Boot + MySQL + Thymeleaf)
+- 🧪 Learning to write tests with JUnit and using Git/GitHub for version control
+- 🌱 Exploring: REST APIs, React.js basics, MVC architecture
+- 📫 Connect with me: [your-linkedin-url] • [your-email]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack
+Java, Spring Boot, JDBC, Servlets, JSP, MySQL, HTML, CSS, JavaScript, Git, Maven, Eclipse, VS Code
+
+Academic Projects
+1. Student Management System – CRUD operations with Spring Boot, MySQL, and Thymeleaf
+2. ToDo List App – Add, update, delete tasks using Java, MySQL, HTML/CSS
+3. Personal Portfolio – Responsive website built with HTML, CSS, and JavaScript
+
